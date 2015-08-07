@@ -1,14 +1,3 @@
-# Sections:
-
-* [UMA-Legal: Mission and Scope](https://github.com/xmlgrrl/UMA-Specifications/wiki/UMA-Legal:-Background-and-Context#uma-legal-group-mission-and-scope)
-
-* [UMA-Legal: Meeting Minutes and Notes](https://github.com/xmlgrrl/UMA-Specifications/wiki/UMA-Legal:-Background-and-Context#uma-legal-meeting-minutes)
-
-* [UMA Background Materials](https://github.com/xmlgrrl/UMA-Specifications/wiki/UMA-Legal:-Background-and-Context#select-relevant-background-materials)
-
-
-* [UMA Transactional Touchpoints](https://github.com/xmlgrrl/UMA-Specifications/wiki/UMA-Legal:-Background-and-Context#legal-context-and-opportunity-canvas)
-
 # UMA Legal Group Mission and Scope
 
 **Initial mission statement: "Develop recommendations about resource owner-and-requesting party [Alice-and-Bob], resource server-and-authorization server [service-and-hub], and any other transactional relationships in the UMA environment, keeping in mind international jurisdictional friendliness; applicability to many different vertical and horizontal use cases, including health; and support of higher-level access federation trust frameworks and similar efforts."**  
