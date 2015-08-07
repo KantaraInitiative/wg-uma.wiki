@@ -8,7 +8,7 @@
 
 Parties operating and using UMA software entities have opportunities to establish agreements about mutual rights, responsibilities, and common interpretations of UMA constructs for consistent and expected software behavior. These agreements can be used to improve the parties' respective security postures, and written profiles are a key mechanism for conveying and enforcing these agreements. Section 6 discusses profiling. Section 5 discusses profiling for extensibility. [UMA-obligations] discusses the development of binding obligations.
 
-## 9 Privacy Considerations
+### 9 Privacy Considerations
 
 The authorization server comes to be in possession of resource set information that may reveal information about the resource owner, which the authorization server's trust relationship with the resource server is assumed to accommodate. However, the client is a less-trusted party -- in fact, entirely untrustworthy until authorization data is associated with its RPT. The more information about a resource set that is registered, the more risk of privacy compromise there is through a less-trusted authorization server.
 
@@ -32,7 +32,7 @@ Claim description: Array of objects, each describing a set of scoped, time-limit
 Change controller: Kantara Initiative User-Managed Access Work Group - wg-uma@kantarainitiative.org
 Specification document: Section 3.3.2 in this document
 
-## 10.2 Well-Known URI Registration
+### 10.2 Well-Known URI Registration
 
 This specification registers the well-known URI defined in Section 1.4.
 
