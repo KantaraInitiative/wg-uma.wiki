@@ -1,6 +1,38 @@
-> I've written up some materials in prep for the call.  Not sure where best to iterate and so I'm posting below, in this Wiki page:  
 
+# UMA Legal Group Mission and Scope
+
+## Initial mission statement: "Develop recommendations about resource owner-and-requesting party [Alice-and-Bob], resource server-and-authorization server [service-and-hub], and any other transactional relationships in the UMA environment, keeping in mind international jurisdictional friendliness; applicability to many different vertical and horizontal use cases, including health; and support of higher-level access federation trust frameworks and similar efforts."  
+
+> COMMENT: Purpose of this group is to proactively map UMA’s flows to recommendations that contract lawyers would be comfortable with. The goal of this mapping and other subgroup work is to remove inhibitors to UMA’s adoption in a variety of contractual and legal ecosystems. 
+
+> COMMENT: There are many ways to promote lawyers' familiarity and general comfort with adoption and use of new technologies and the corresponding contracts and other legal instruments. Legal materials corresponding to UMA technical specifications are a good method of removing or reducing the power of inhibitors to adoption.
+
+> COMMENT:  Important concepts identified thus far: “Transaction", “consent", “licensure",  “contract" , "data protection” and “privacy” are key words. 
 # Select Relevant Background Materials
+
+
+## Key UMA Meeting Minutes
+
+Here is a selection from the minutes of the July 16 meeting as they relate to formation of the UMA Legal group:
+ 
+The license model we discussed last time could be extended with the machine-readable license language.  Tim brought up if we bake the language into the scope (or even resource set?) descriptions; this is an idea Dazza had a long time ago. 
+
+Eve calls this a "notice model" because the act of using the scopes (exercising the license?) binds the RqP. Jon would say, rather that the RO is the licensor and has issued the license; it's the opposite of a notice model. You can have choice exercised through the issuance of multiple different licenses.
+
+Eve's attempt at a dialogue that achieves Bob's consent need not be mapped to contract; licensure could work as a model too, says Jon.
+
+The time seems to be right to start having legal subgroup meetings to come to recommendations about 
+RO-RqP, 
+RS-AS, and 
+any other transactional relationships in the UMA environment. 
+
+Adrian suggests inviting Jim Hazard as well. The goals might be:
+
+·         Jurisdictional friendliness internationally
+·         Applicability to many different vertical and horizontal use cases, including health
+·         Support of higher-level access federation trust frameworks and similar efforts
+
+[Comments: A firmer grounding in contract enforceability and other sources of legally binding rules would be helpful.  The scope authorization information seen by a user when they grant consent to access a protected resource is important.  The notes above suggest this information has been discussed as an opportunity to provide notice or grant a license.  These are both valuable and accurate views.  It is also true that the moment a user sees terms of authorization and has the choice whether to grant consent is an opportunity to create and preserve evidence of a binding agreement between the parties (current and future) to transactions conducted based on the consent then given.  It is recommended that the terms of authorization be construed as material parts of the agreement between parties to the transactions involving the authorizations provided by the user.]
 
 ## Key Legally Relevant UMA Provisions
 
@@ -43,54 +75,6 @@ This specification registers the well-known URI defined in Section 1.4.
 URI suffix: uma-configuration
 Change controller: Kantara Initiative User-Managed Access Work Group - wg-uma@kantarainitiative.org
 Specification document: Section 1.4 in this document
-
-## Key UMA Meeting Minutes
-
-Here is a selection from the minutes of the July 16 meeting:
- 
-The license model we discussed last time could be extended with the machine-readable license language.  Tim brought up if we bake the language into the scope (or even resource set?) descriptions; this is an idea Dazza had a long time ago. 
-
-Eve calls this a "notice model" because the act of using the scopes (exercising the license?) binds the RqP. Jon would say, rather that the RO is the licensor and has issued the license; it's the opposite of a notice model. You can have choice exercised through the issuance of multiple different licenses.
-
-Eve's attempt at a dialogue that achieves Bob's consent need not be mapped to contract; licensure could work as a model too, says Jon.
-
-The time seems to be right to start having legal subgroup meetings to come to recommendations about 
-RO-RqP, 
-RS-AS, and 
-any other transactional relationships in the UMA environment. 
-
-Adrian suggests inviting Jim Hazard as well. The goals might be:
-
-·         Jurisdictional friendliness internationally
-·         Applicability to many different vertical and horizontal use cases, including health
-·         Support of higher-level access federation trust frameworks and similar efforts
-
-[Comments: A firmer grounding in contract enforceability and other sources of legally binding rules would be helpful.  The scope authorization information seen by a user when they grant consent to access a protected resource is important.  The notes above suggest this information has been discussed as an opportunity to provide notice or grant a license.  These are both valuable and accurate views.  It is also true that the moment a user sees terms of authorization and has the choice whether to grant consent is an opportunity to create and preserve evidence of a binding agreement between the parties (current and future) to transactions conducted based on the consent then given.  It is recommended that the terms of authorization be construed as material parts of the agreement between parties to the transactions involving the authorizations provided by the user.]
-
-## Email Summary of Eve’s Intended Direction
-
-1. Paraphrasing, you seek to proactively map UMA’s flows to recommendations that contract lawyers would be comfortable with. The goal of this mapping and other subgroup work is to remove inhibitors to UMA’s adoption in a variety of contractual and legal ecosystems. 
-
-There are many ways to promote lawyers' familiarity and general comfort with adoption and use of new technologies and the corresponding contracts and other legal instruments. I agree this is a great method of removing or reducing the power of inhibitors to adoption...
-
-2. The mission is: "Develop recommendations about resource owner-and-requesting party [Alice-and-Bob], resource server-and-authorization server [service-and-hub], and any other transactional relationships in the UMA environment, keeping in mind international jurisdictional friendliness; applicability to many different vertical and horizontal use cases, including health; and support of higher-level access federation trust frameworks and similar efforts."  
-
-This is not really coherent to me. But that's ok. See item #4. 
-
-3. “Transaction", “consent", “licensure",  “contract" , "data protection” and “privacy” are key words. This is really helpful to see spelled out and I agree that each word and concept is important. 
-
-4. I suggest the best initial task of the group would be to collectively (online especially) home a mission and scope statement starting from what you wrote (see item #2) in a way that tracks to whatever the people involved agree would be likely to achieve your goals (see item #1) and can more or less realistically agree to work on together until it's completed. Tweaking the mission to achieve the goals could - in a pinch - also serve as the output of this group in the form of a recommendation to the full UMA committee of what needs to be done on the legal front. Or if it is more productive the legal group may also be able to turn out some good artifacts along the lines of whatever it says needs to be created (model contracts?  Contract and Scope approaches? Legal Education webinars? Draft Statutes? Etc)
-
-Thanks,
- - Dazza
-
-## Recent UMA Email Regarding Consent Management:
-
-Allan Foster Proposes: “In the discussion there was talk of the new flow,  and how we get Bob's consent.  It came to me that we are only talking about using the token endpoint, at the moment.  In order to collect claims about Bob, wouldn't we need to use the User Endpoint?  If so,  this should happen early in the flow,  and is where the actual consent can be captured”
-
-Eve Replies: “Oh right, we were talking as if “Bob” would go to the token endpoint, and he never would. He would have to be sent to the OAuth authorization endpoint to authorize the issuance of the token. Is it accurate to say that he would also be authorizing the general interaction between the AS and client (that participating in an UMA-flavored grant flow and thus planning to do extra stuff like perhaps exchange claims)?”
-
-
 
 # Legal Context and Opportunity Canvas
 
