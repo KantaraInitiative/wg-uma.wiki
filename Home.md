@@ -7,13 +7,17 @@
 * [UMA-Legal: Use Cases, Roles and Obligations](https://github.com/xmlgrrl/UMA-Specifications/wiki/UMA-Legal:-Use-Cases,-Roles-and-Obligations)
 
 **For UMA's GitHub Issues**:
-* Open Issues: https://github.com/xmlgrrl/UMA-Specifications/issues
+
+* Active Issues: https://github.com/xmlgrrl/UMA-Specifications/issues
+
 * Closed Issues: https://github.com/xmlgrrl/UMA-Specifications/issues?q=is%3Aissue+is%3Aclosed
 
 **UMA Email Archives**: 
 * Kantara Mailman Archives: http://kantarainitiative.org/pipermail/wg-uma/ 
+
 * Google Group Email Archives: https://groups.google.com/forum/#!forum/kantara-initiative-uma-wg
 
 
 **Kantara's UMA Workgroup Page**:
+
 * https://kantarainitiative.org/confluence/display/uma/Home
