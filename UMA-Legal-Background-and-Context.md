@@ -4,11 +4,11 @@
 
 > COMMENT: Section 8.4 and 9 describe direct legal benchmarks.  Sections 3.2 and 10.x relate to key transactions and log data forming evidence relevant to expected legal conduct and results. Logging is a key way to create and preserve relevant evidence and a good example in rules that apply to parties using OpenID Connect can be found here: https://github.com/mitreid-connect/trust-framework/blob/master/TrustFramework.md#36-event-logging   A great example is with Consent Receipt work.  This is fundamentally about evidence in the context of this topic: https://github.com/xmlgrrl/UMA-Specifications/wiki/UMA-Legal-Background-and-Context#legal-evidence
 
-8.4. Profiles, Binding Obligations, and Trust Establishment
+### 8.4 Profiles, Binding Obligations, and Trust Establishment
 
 Parties operating and using UMA software entities have opportunities to establish agreements about mutual rights, responsibilities, and common interpretations of UMA constructs for consistent and expected software behavior. These agreements can be used to improve the parties' respective security postures, and written profiles are a key mechanism for conveying and enforcing these agreements. Section 6 discusses profiling. Section 5 discusses profiling for extensibility. [UMA-obligations] discusses the development of binding obligations.
 
-9. Privacy Considerations
+## 9 Privacy Considerations
 
 The authorization server comes to be in possession of resource set information that may reveal information about the resource owner, which the authorization server's trust relationship with the resource server is assumed to accommodate. However, the client is a less-trusted party -- in fact, entirely untrustworthy until authorization data is associated with its RPT. The more information about a resource set that is registered, the more risk of privacy compromise there is through a less-trusted authorization server.
 
@@ -17,26 +17,26 @@ The primary privacy duty of UMA's design is to the resource owner. However, priv
 Parties operating and using UMA software entities have opportunities to establish agreements about mutual rights, responsibilities, and common interpretations of UMA constructs for consistent and expected software behavior. These agreements can be used to improve the parties' respective privacy postures. For information about the additional technical, operational, and legal elements of trust establishment, see [UMA-obligations]. Additional considerations related to Privacy by Design concepts are discussed in [UMA-PbD].
 
 
-3.2. Resource Server Registers Requested Permission With Authorization Server
+### 3.2 Resource Server Registers Requested Permission With Authorization Server
 
 The resource server uses the protection API's permission registration endpoint to register a requested permission with the authorization server that would suffice for the client's access attempt. The authorization server returns a permission ticket for the resource server to give to the client in its response. The PAT provided in the API request implicitly identifies the resource owner ("subject") to which the permission applies...
 
-10.1. JSON Web Token Claims Registration
+### 10.1 JSON Web Token Claims Registration
 
 This specification registers the claim defined in Section 3.3.2.
 
-10.1.1. Registry Contents
+### 10.1.1 Registry Contents
 
 Claim name: permissions
 Claim description: Array of objects, each describing a set of scoped, time-limitable entitlements to a resource set
 Change controller: Kantara Initiative User-Managed Access Work Group - wg-uma@kantarainitiative.org
 Specification document: Section 3.3.2 in this document
 
-10.2. Well-Known URI Registration
+## 10.2 Well-Known URI Registration
 
 This specification registers the well-known URI defined in Section 1.4.
 
-10.2.1. Registry Contents
+### 10.2.1 Registry Contents
 
 URI suffix: uma-configuration
 Change controller: Kantara Initiative User-Managed Access Work Group - wg-uma@kantarainitiative.org
