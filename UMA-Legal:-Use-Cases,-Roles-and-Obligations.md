@@ -1,12 +1,6 @@
 # Sections:
 
 
-
-* [Anchoring Obligations to Key Legal Touchpoints](https://github.com/xmlgrrl/UMA-Specifications/wiki/UMA-Legal:-Use-Cases,-Roles-and-Obligations#anchoring-obligations-to-key-legal-touchpoints)
-
-* [Tieing Evidence to Obligations](https://github.com/xmlgrrl/UMA-Specifications/wiki/UMA-Legal:-Use-Cases,-Roles-and-Obligations#tieing-evidence-to-obligations)
-
-
 # 1. Initial Potential Legal Use Cases 
 > COMMENT: From Adrian
 
@@ -83,13 +77,11 @@ Bob’s client signs into the HIE, discovers Alice, gets authorization to EHR-1.
        2.4.3.  Authorizing Party-Resource Server Operator:
                Introduce-Authorization-Server 
 
-# Discussion of Issues and Options
-
-##  Anchoring Obligations to Key Legal Touchpoints
+# 3.1 Linking Obligations to Roles at Key Legal Touchpoints
 
 What are the definite and common touchpoints between parties conducting UMA transactions?  These are good places to look for purposes of understanding how and when any given party adopts an UMA role. These are also good places to reveal how and when any given party that has adopted an UMA role will then form UMA relationships with other parties in who have also adopted their own respective UMA roles. 
 
-## Extrapolating from Existing Legal Scenarios 
+## 3.1.1 Extrapolating from Existing Legal Scenarios 
 
 An efficient and effective moment to adhere role-based obligations in a commercial transaction or other legal interaction is at the time a party initially adopts their role in that system.  This is like changing state from the role of "window-shopper" to "paying-customer".  In the online world, the role of paying customer and merchant also has set of contracts associated with it.  Ideally, no user will conduct transactions until after they have clearly assented to the agreements related to the role(s) associated with their account relationship(s).  A person adopts the role of "student" of a university when they have, among other things, agreed to a set of terms that define their role and corresponding rights, obligations and certain key relationships.  Similarly, a person takes on the role of "account holder" with a depository bank when they, among other things, sign the contract to set up a bank account.  A person has many roles that have no clear legal agreements associated with them in many situations including social, family, workplace, political and other contexts. A person may even develop a more formal role such as "client" with a lawyer based only on the context of conversations but without any written agreement.  Some of these roles have definite legal consequences based on other bodies of law like statutes, regulations and judicial holdings.  In some cases, roles may have multiple relevant contracts that are related to the role but none directly focused on the role, such as when two or more people discuss a business transaction at a professional conference.  Such people may be playing a clear social role of "prospective buyer" and "prospective seller" but they have no direct relationship or agreement with the other party.  
 
@@ -105,15 +97,19 @@ Some of the key "gate" events associated with roles include:
 
 What are the key events and threshold conditions that necessarily must happen for any given party to a) adopt an UMA role and b) to interact with any other party in their respective UMA role and c) to conduct a transaction effectuating or relying upon consent to authorize access to protected resources?  These are very good nexus points to identify the candidate events best suited for ensuring agreed obligations adhere to the UMA roles and relationships of legal parties. 
 
-## The Grant of Authorization for Future Automated Transactions
+## 3.1.2 The Grant of Authorization for Future Automated Transactions
 
 When the user sees the individual authorizations connected to a scope and chooses to grant consent we have a major legal nexus point.  This is the time, place and manner when parties agree to the same thing.  This is the moment of value and of opportunity to structure the deals, relationships, transactions and other expectations of the parties to that agreement.  
 
 The grant of a license is a very narrow example of the broader legal opportunity canvas I just described.  The agreement to terms certainly may in some cases be specifically to license use of intellectual property belonging to the resource owner - can cover many common OAuth 2 use cases that do not involve the license of any property right of the resource owner but do involve the contractual mutual commitment of parties to provide or receive a wide variety of services, to conduct a range of transactions or to take many other types of actions.  From a legal perspective, the agreement to terms also provides evidence of notice provided to a user.  But when you walk into a store to buy mobile phone service does the provider simply show you the contract so you have been put on notice of it, or do they ask you to sign it and give you a copy for your records?  The act of creating and preserving evidence of user assent to terms provides a clear record to all parties concerned upon which future actions can prudently be based.  This act is commonly known as an “electronic signature” and it assumes the parties (the user and the other parties) are agreeing to binding obligations.  The context and circumstances surrounding this use case should demonstrate that an ordinary reasonable person would have understood what was happening.  Some services use the flashing of OAuth 2 permissions as though it is nothing more than putting the user on notice and could plausibly be accomplished as a tiny link on the bottom of a screen of text (as happens with terms and conditions, privacy policies and other user agreements today).  By contrast, however, the cornerstone of OAuth 2 is an explicit user action that clearly indicates a human has assented to a specific set of authorizations.  All of the authorizations are visible to them on the same screen assent is provided.  This could not be a more obvious legal interaction pattern.  It is called “contractual assent”.  Assent is the basic mechanism used for UMA types of grants, which depending on the context could also be known as “consent” or “approval” or “authorization” and most notably the execution an “electronic signature”.  
 
-## Key Legal Terms and Constructs:
+## 3.1.2 Applying Key Legal Terms and Constructs:
 
-UMA Legal Consent to Future Automated Transactions Through Electronic Agents 
+One key legal aspect of UMA is that it enables authorization for future automated transactions.  This can be a major convenience and it is also strategic for enabling an architecture that can put individual people in the center of personal data control because it decouples the account relationships between the authorization service and the resource service.  This also has legal implications because it means a person is providing consent for specific transactions and legal parties that are not yet known.  Typically, the moment a person provides an OAuth 2 consent it is in the specific context of affording access permissions to named parties (eg "Dropbox, inc" or "MIT" etc) using named applications or services (the "clients" that are registered and have authorization tokens already hence are in a position to be granted access by a given user).  With UMA, the defined policies and scope-based protected resource access authorizations must sometimes be applied to as yet unknown future parties and apps/services. 
+
+The risk based decisions are therefore more complex and the potential types of business relationships can not be assessed.  The future business (not technical) roles and relationships corresponding to UMA access could involve a wide array of different legal scenarios, including employee/workplace, consumer/commercial, patient/health, citizen/political, social/friends, parent/family, broker/investor, student/school, etc. The future business/legal roles and relationships associated with use of UMA roles could therefore correspond to different sets of important rights, obligations that could change or even reverse expectations about data ownership rights and other key deal points upon which authorization decisions would be premised.
+
+**UMA Legal Consent to Future Automated Transactions Through Electronic Agents**
 
 UETA: “A contract may be formed by the interaction of electronic agents of the parties, even if no individual was aware of or reviewed the electronic agents’ actions or the resulting terms and agreements.”
 
@@ -125,7 +121,7 @@ UETA: “A contract may be formed by the interaction of electronic agents of the
 
 “Electronic signature” means an electronic sound, symbol, or process attached to or logically associated with a record and executed or adopted by a person with the intent to sign the record.
 
-## Applying Terms and Constructs to UMA
+**Applying Terms and Constructs to UMA**
 
 Deploy UMA systems such that an electronic signature clearly authorizes an electronic agent to conduct pre-defined future electronic transactions on behalf of and binding upon that user.
 
@@ -139,7 +135,7 @@ The authorization is exists and can be captured at three levels: human readable,
 
 The human readable authorization is what the user sees when they click the green button and it is what should be primarily responsible for defining the expected business and legal outcomes resulting from that user action.  The machine readable authorization is technically defined primarily by the respective scopes correlating to the permissions displayed to the user defining what they are consenting to approve.  The lawyer readable authorization is defined by the contracts, licenses, statutes, regulations, judicial holdings and other legal rules applicable to the relevant transactions and the parties.  an electronic agent (user agents and other services via OAuth 2 enabled system).
 
-# Tieing Evidence to Obligations
+# 3.2 Tieing Evidence to Obligations
 
 From a legal perspective, the most important aspect of records like logs and receipts is "evidence".   The work on Consent Receipt is a direct example of how logging and record keeping can provide reliable evidence of the transactions and other actions of parties using UMA. Creating and preserving the right evidence of transactions is important for basic service delivery (for day to day operations and performance measurement as well as continuity in the event of disruptions and other direct business purposes) and also the legal purpose of ensuring compliance with rules and capability of proving what happened in the event of later disputes and other reviews.
 
