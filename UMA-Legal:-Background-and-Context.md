@@ -4,7 +4,7 @@
 
 * [UMA-Legal: Notes](https://github.com/xmlgrrl/UMA-Specifications/wiki/UMA-Legal:-Background-and-Context#uma-legal-meeting-minutes)
 
-* [UMA Background Materials]
+* [UMA Background Materials](https://github.com/xmlgrrl/UMA-Specifications/wiki/UMA-Legal:-Background-and-Context#select-relevant-background-materials)
 
 
 * [UMA Transactional Touchpoints](https://github.com/xmlgrrl/UMA-Specifications/wiki/UMA-Legal:-Background-and-Context#legal-context-and-opportunity-canvas)
