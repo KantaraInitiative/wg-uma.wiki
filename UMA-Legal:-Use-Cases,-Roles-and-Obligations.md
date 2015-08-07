@@ -1,6 +1,3 @@
-# Sections:
-
-
 # 1. Initial Potential Legal Use Cases 
 > COMMENT: From Adrian
 
