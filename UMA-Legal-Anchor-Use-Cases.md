@@ -2,7 +2,7 @@
 
 From Party to Party Relationships from Binding Obligations
 
-  ## 2.2.  Obligations of the Requesting Party  . . . . . . . . . . . 11
+## 2.2.  Obligations of the Requesting Party  . . . . . . . . . . . 11
 
        2.2.1.  Requesting Party-Authorizing Party: Adhere-to-Terms  . 11
        2.2.2.  Requesting Party-Authorizing Party:
@@ -12,7 +12,7 @@ From Party to Party Relationships from Binding Obligations
        2.2.4.  Requesting Party-Resource Server Operator:
                Is-Legitimate-Bearer . . . . . . . . . . . . . . . . . 12
 
- ##    2.3.  Obligations of the Resource Server Operator  . . . . . . . 13
+##    2.3.  Obligations of the Resource Server Operator  . . . . . . . 13
 
        2.3.1.  Resource Server Operator-Authorizing Party:
                Delegate-Protection  . . . . . . . . . . . . . . . . . 13
@@ -23,7 +23,7 @@ From Party to Party Relationships from Binding Obligations
        2.3.4.  Resource Server Operator-Requesting Party:
                Give-Accurate-Access . . . . . . . . . . . . . . . . . 14
 
- ##    2.4.  Obligations of the Authorization Server Operator . . . . . 15
+##    2.4.  Obligations of the Authorization Server Operator . . . . . 15
 
        2.4.1.  Authorization Server Operator-Authorizing Party:
                Follow-Policies-Accurately-and-Timely  . . . . . . . . 15
@@ -32,9 +32,13 @@ From Party to Party Relationships from Binding Obligations
        2.4.3.  Authorization Server Operator-Requesting Party:
                Request-Limited-Claims . . . . . . . . . . . . . . . . 15
 
- ##    2.5.  Obligations of the Authorizing Party . . . . . . . . . . . 16
+##    2.5.  Obligations of the Authorizing Party . . . . . . . . . . . 16
 
        2.5.1.  Authorizing Party-Requesting Party: Adhere-to-Terms  . 16
+       2.5.2.  Authorizing Party-Authorization Server Operator:
+               Introduce-Resource-Server  . . . . . . . . . . . . . . 16
+       2.5.3.  Authorizing Party-Resource Server Operator:
+               Introduce-Authorization-Server . . . . . . . . . . . . 16
 
 # From Adrian, as  starting point:
 
