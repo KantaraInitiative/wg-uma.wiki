@@ -36,40 +36,40 @@ Bob’s client signs into the HIE, discovers Alice, gets authorization to EHR-1.
 # 2. Initial Party-Role Relationships 
 > COMMENT: from Binding Obligations
 
-## 2.2.  Obligations of the Requesting Party 
+##  2.1 Obligations of the Requesting Party 
 
-       2.2.1.  Requesting Party-Authorizing Party: Adhere-to-Terms  
-       2.2.2.  Requesting Party-Authorizing Party:
+       2.1.1  Requesting Party-Authorizing Party: Adhere-to-Terms  
+       2.1.2.  Requesting Party-Authorizing Party:
                Make-Factual-Representations 
-       2.2.3.  Requesting Party-Authorization Server Operator:
+       2.1.3.  Requesting Party-Authorization Server Operator:
                Supply-Truthful-Claims 
-       2.2.4.  Requesting Party-Resource Server Operator:
+       2.1.4.  Requesting Party-Resource Server Operator:
                Is-Legitimate-Bearer 
 
-##    2.3.  Obligations of the Resource Server Operator 
+##    2.2.  Obligations of the Resource Server Operator 
 
-       2.3.1.  Resource Server Operator-Authorizing Party:
+       2.2.1.  Resource Server Operator-Authorizing Party:
                Delegate-Protection  
-       2.3.2.  Resource Server Operator-Authorization Server
+       2.2.2.  Resource Server Operator-Authorization Server
                Operator: Register-Accurately-and-Timely 
-       2.3.3.  Resource Server Operator-Authorization Server
+       2.2.3.  Resource Server Operator-Authorization Server
                Operator: Respect-Permissions 
-       2.3.4.  Resource Server Operator-Requesting Party:
+       2.2.4.  Resource Server Operator-Requesting Party:
                Give-Accurate-Access
 
-##    2.4.  Obligations of the Authorization Server Operator 
+##    2.3.  Obligations of the Authorization Server Operator 
 
-       2.4.1.  Authorization Server Operator-Authorizing Party:
+       2.3.1.  Authorization Server Operator-Authorizing Party:
                Follow-Policies-Accurately-and-Timely  
-       2.4.2.  Authorization Server Operator-Resource Server
+       2.3.2.  Authorization Server Operator-Resource Server
                Operator: Follow-Policies-Accurately-and-Timely 
-       2.4.3.  Authorization Server Operator-Requesting Party:
+       2.3.3.  Authorization Server Operator-Requesting Party:
                Request-Limited-Claims 
 
-##    2.5.  Obligations of the Authorizing Party
+##    2.4.  Obligations of the Authorizing Party
 
-       2.5.1.  Authorizing Party-Requesting Party: Adhere-to-Terms  
-       2.5.2.  Authorizing Party-Authorization Server Operator:
+       2.4.1.  Authorizing Party-Requesting Party: Adhere-to-Terms  
+       2.4.2.  Authorizing Party-Authorization Server Operator:
                Introduce-Resource-Server 
-       2.5.3.  Authorizing Party-Resource Server Operator:
+       2.4.3.  Authorizing Party-Resource Server Operator:
                Introduce-Authorization-Server 
