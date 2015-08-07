@@ -1,3 +1,12 @@
+# Sections:
+
+
+
+* [Anchoring Obligations to Key Legal Touchpoints](https://github.com/xmlgrrl/UMA-Specifications/wiki/UMA-Legal:-Use-Cases,-Roles-and-Obligations#anchoring-obligations-to-key-legal-touchpoints)
+
+* [Tieing Evidence to Obligations](https://github.com/xmlgrrl/UMA-Specifications/wiki/UMA-Legal:-Use-Cases,-Roles-and-Obligations#tieing-evidence-to-obligations)
+
+
 # 1. Initial Potential Legal Use Cases 
 > COMMENT: From Adrian
 
@@ -74,8 +83,27 @@ Bob’s client signs into the HIE, discovers Alice, gets authorization to EHR-1.
        2.4.3.  Authorizing Party-Resource Server Operator:
                Introduce-Authorization-Server 
 
+# Discussion of Issues and Options
 
-#  Anchoring Obligations to Key Legal Touchpoints
+##  Anchoring Obligations to Key Legal Touchpoints
+
+What are the definite and common touchpoints between parties conducting UMA transactions?  These are good places to look for purposes of understanding how and when any given party adopts an UMA role. These are also good places to reveal how and when any given party that has adopted an UMA role will then form UMA relationships with other parties in who have also adopted their own respective UMA roles. 
+
+## Extrapolating from Existing Legal Scenarios 
+
+An efficient and effective moment to adhere role-based obligations in a commercial transaction or other legal interaction is at the time a party initially adopts their role in that system.  This is like changing state from the role of "window-shopper" to "paying-customer".  In the online world, the role of paying customer and merchant also has set of contracts associated with it.  Ideally, no user will conduct transactions until after they have clearly assented to the agreements related to the role(s) associated with their account relationship(s).  A person adopts the role of "student" of a university when they have, among other things, agreed to a set of terms that define their role and corresponding rights, obligations and certain key relationships.  Similarly, a person takes on the role of "account holder" with a depository bank when they, among other things, sign the contract to set up a bank account.  A person has many roles that have no clear legal agreements associated with them in many situations including social, family, workplace, political and other contexts. A person may even develop a more formal role such as "client" with a lawyer based only on the context of conversations but without any written agreement.  Some of these roles have definite legal consequences based on other bodies of law like statutes, regulations and judicial holdings.  In some cases, roles may have multiple relevant contracts that are related to the role but none directly focused on the role, such as when two or more people discuss a business transaction at a professional conference.  Such people may be playing a clear social role of "prospective buyer" and "prospective seller" but they have no direct relationship or agreement with the other party.  
+
+There may be other relevant contracts in this situation, such as an NDA and other terms with their respective employers, agreements with professional associations they belong to, codes of conduct by organizations that have provided one of the parties with an accreditation or certification, etc. In the absence of a clear and definite contract it can be difficult to reliably assess the rights, obligations and other expectations with respect to the parties playing the other roles.  
+
+With UMA, there are valuable opportunities to ensure parties are aware of and have agreed to minimum expectations associated with the roles and relationships with other parties conducting UMA enables transactions. In part this is because UMA enabled transactions occur online and not in physical spaces.  Therefore, in general, the moment a party adopts an UMA role and the moment an interaction is conducted with any party in another UMA role can be anticipated and to some extent designed to structure clear and reliable legal relationships.  In addition, because UMA uses OAuth 2, there are a very well suited set of key legal "touchpoints" that each party will have experienced in order to take an action in their UMA role or to conduct an interaction with any other party playing an UMA role. 
+
+Some of the key "gate" events associated with roles include:
+
+* "Client Registration" (manual or dynamic) when an app or service is on-boarded
+* "Authorizing Party" activates an account with an AS
+* "Authorizing Party" grants permissions to a Requesting Party
+
+What are the key events and threshold conditions that necessarily must happen for any given party to a) adopt an UMA role and b) to interact with any other party in their respective UMA role and c) to conduct a transaction effectuating or relying upon consent to authorize access to protected resources?  These are very good nexus points to identify the candidate events best suited for ensuring agreed obligations adhere to the UMA roles and relationships of legal parties. 
 
 ## The Grant of Authorization for Future Automated Transactions
 
