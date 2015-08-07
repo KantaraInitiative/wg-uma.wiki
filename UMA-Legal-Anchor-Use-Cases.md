@@ -1,46 +1,46 @@
 # From Binding Obs
 
-From Party to Party Relationships from Binding Obligations
+Identified Party-Role Relationships (from Binding Obligations)
 
-## 2.2.  Obligations of the Requesting Party  . . . . . . . . . . . 11
+## 2.2.  Obligations of the Requesting Party 
 
-       2.2.1.  Requesting Party-Authorizing Party: Adhere-to-Terms  . 11
+       2.2.1.  Requesting Party-Authorizing Party: Adhere-to-Terms  
        2.2.2.  Requesting Party-Authorizing Party:
-               Make-Factual-Representations . . . . . . . . . . . . . 12
+               Make-Factual-Representations 
        2.2.3.  Requesting Party-Authorization Server Operator:
-               Supply-Truthful-Claims . . . . . . . . . . . . . . . . 12
+               Supply-Truthful-Claims 
        2.2.4.  Requesting Party-Resource Server Operator:
-               Is-Legitimate-Bearer . . . . . . . . . . . . . . . . . 12
+               Is-Legitimate-Bearer 
 
-##    2.3.  Obligations of the Resource Server Operator  . . . . . . . 13
+##    2.3.  Obligations of the Resource Server Operator 
 
        2.3.1.  Resource Server Operator-Authorizing Party:
-               Delegate-Protection  . . . . . . . . . . . . . . . . . 13
+               Delegate-Protection  
        2.3.2.  Resource Server Operator-Authorization Server
-               Operator: Register-Accurately-and-Timely . . . . . . . 13
+               Operator: Register-Accurately-and-Timely 
        2.3.3.  Resource Server Operator-Authorization Server
-               Operator: Respect-Permissions  . . . . . . . . . . . . 14
+               Operator: Respect-Permissions 
        2.3.4.  Resource Server Operator-Requesting Party:
-               Give-Accurate-Access . . . . . . . . . . . . . . . . . 14
+               Give-Accurate-Access
 
-##    2.4.  Obligations of the Authorization Server Operator . . . . . 15
+##    2.4.  Obligations of the Authorization Server Operator 
 
        2.4.1.  Authorization Server Operator-Authorizing Party:
-               Follow-Policies-Accurately-and-Timely  . . . . . . . . 15
+               Follow-Policies-Accurately-and-Timely  
        2.4.2.  Authorization Server Operator-Resource Server
-               Operator: Follow-Policies-Accurately-and-Timely  . . . 15
+               Operator: Follow-Policies-Accurately-and-Timely 
        2.4.3.  Authorization Server Operator-Requesting Party:
-               Request-Limited-Claims . . . . . . . . . . . . . . . . 15
+               Request-Limited-Claims 
 
-##    2.5.  Obligations of the Authorizing Party . . . . . . . . . . . 16
+##    2.5.  Obligations of the Authorizing Party
 
-       2.5.1.  Authorizing Party-Requesting Party: Adhere-to-Terms  . 16
+       2.5.1.  Authorizing Party-Requesting Party: Adhere-to-Terms  
        2.5.2.  Authorizing Party-Authorization Server Operator:
-               Introduce-Resource-Server  . . . . . . . . . . . . . . 16
+               Introduce-Resource-Server 
        2.5.3.  Authorizing Party-Resource Server Operator:
-               Introduce-Authorization-Server . . . . . . . . . . . . 16
+               Introduce-Authorization-Server 
 
-# From Adrian, as  starting point:
+# Initial Potential Legal Use Cases (From Adrian)
 
 There may be only 4 distinct use-cases for UMA in healthcare. I wrote this in order to prepare for the legal subgroup this morning. Feel free to share if it's useful.
 
