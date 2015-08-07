@@ -1,5 +1,29 @@
 # UMA-Legal Meeting Minutes
 
+## UMA Workgroup July 16, 2015
+
+Here is a selection from the minutes of the July 16 meeting as they relate to formation of the UMA Legal group:
+ 
+The license model we discussed last time could be extended with the machine-readable license language.  Tim brought up if we bake the language into the scope (or even resource set?) descriptions; this is an idea Dazza had a long time ago. 
+
+Eve calls this a "notice model" because the act of using the scopes (exercising the license?) binds the RqP. Jon would say, rather that the RO is the licensor and has issued the license; it's the opposite of a notice model. You can have choice exercised through the issuance of multiple different licenses.
+
+Eve's attempt at a dialogue that achieves Bob's consent need not be mapped to contract; licensure could work as a model too, says Jon.
+
+The time seems to be right to start having legal subgroup meetings to come to recommendations about 
+RO-RqP, 
+RS-AS, and 
+any other transactional relationships in the UMA environment. 
+
+Adrian suggests inviting Jim Hazard as well. The goals might be:
+
+·         Jurisdictional friendliness internationally
+·         Applicability to many different vertical and horizontal use cases, including health
+·         Support of higher-level access federation trust frameworks and similar efforts
+
+[Comments: A firmer grounding in contract enforceability and other sources of legally binding rules would be helpful.  The scope authorization information seen by a user when they grant consent to access a protected resource is important.  The notes above suggest this information has been discussed as an opportunity to provide notice or grant a license.  These are both valuable and accurate views.  It is also true that the moment a user sees terms of authorization and has the choice whether to grant consent is an opportunity to create and preserve evidence of a binding agreement between the parties (current and future) to transactions conducted based on the consent then given.  It is recommended that the terms of authorization be construed as material parts of the agreement between parties to the transactions involving the authorizations provided by the user.]
+
+
 ## August 7, 2015 (First Meeting)
 
 Attending: Eve, Scott, Adrian, Dazza, Jon, Mark, Jim, Thomas, Tim
@@ -37,30 +61,6 @@ Next steps:
   . Remedial UMA flow explanation
   . Use case discussion and logging/receipts and data rights ownership
   . Licensure vs. contract
-
-
-## UMA Workgroup July 16, 2015
-
-Here is a selection from the minutes of the July 16 meeting as they relate to formation of the UMA Legal group:
- 
-The license model we discussed last time could be extended with the machine-readable license language.  Tim brought up if we bake the language into the scope (or even resource set?) descriptions; this is an idea Dazza had a long time ago. 
-
-Eve calls this a "notice model" because the act of using the scopes (exercising the license?) binds the RqP. Jon would say, rather that the RO is the licensor and has issued the license; it's the opposite of a notice model. You can have choice exercised through the issuance of multiple different licenses.
-
-Eve's attempt at a dialogue that achieves Bob's consent need not be mapped to contract; licensure could work as a model too, says Jon.
-
-The time seems to be right to start having legal subgroup meetings to come to recommendations about 
-RO-RqP, 
-RS-AS, and 
-any other transactional relationships in the UMA environment. 
-
-Adrian suggests inviting Jim Hazard as well. The goals might be:
-
-·         Jurisdictional friendliness internationally
-·         Applicability to many different vertical and horizontal use cases, including health
-·         Support of higher-level access federation trust frameworks and similar efforts
-
-[Comments: A firmer grounding in contract enforceability and other sources of legally binding rules would be helpful.  The scope authorization information seen by a user when they grant consent to access a protected resource is important.  The notes above suggest this information has been discussed as an opportunity to provide notice or grant a license.  These are both valuable and accurate views.  It is also true that the moment a user sees terms of authorization and has the choice whether to grant consent is an opportunity to create and preserve evidence of a binding agreement between the parties (current and future) to transactions conducted based on the consent then given.  It is recommended that the terms of authorization be construed as material parts of the agreement between parties to the transactions involving the authorizations provided by the user.]
 
 
 # Select Relevant Background Materials
