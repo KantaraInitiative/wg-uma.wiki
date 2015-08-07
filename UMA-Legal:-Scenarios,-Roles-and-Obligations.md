@@ -1,4 +1,4 @@
-# 1. Initial Potential Legal Use Cases 
+# 1. Initial Potential Legal Scenarios 
 > COMMENT: From Adrian
 
 There may be only 4 distinct use-cases for UMA in healthcare. I wrote this in order to prepare for the legal subgroup this morning. Feel free to share if it's useful.
