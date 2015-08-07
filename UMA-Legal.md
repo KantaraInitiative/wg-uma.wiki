@@ -4,7 +4,7 @@
 
 ## Key Legally Relevant UMA Provisions
 
-> COMMENT: Section 8.4 and 9 describe direct legal benchmarks.  Sections 3.2 and 10.x relate to key transactions and log data forming evidence relevant to expected legal conduct and results. Logging is a key way to create and preserve relevant evidence and a good example in rules that apply to parties using OpenID Connect can be found here: https://github.com/mitreid-connect/trust-framework/blob/master/TrustFramework.md#36-event-logging 
+> COMMENT: Section 8.4 and 9 describe direct legal benchmarks.  Sections 3.2 and 10.x relate to key transactions and log data forming evidence relevant to expected legal conduct and results. Logging is a key way to create and preserve relevant evidence and a good example in rules that apply to parties using OpenID Connect can be found here: https://github.com/mitreid-connect/trust-framework/blob/master/TrustFramework.md#36-event-logging   A great example is with Consent Receipt work.  This is fundamentally about evidence in the context of this topic: https://github.com/xmlgrrl/UMA-Specifications/wiki/UMA-Legal#legal-evidence-1
 
 8.4. Profiles, Binding Obligations, and Trust Establishment
 
