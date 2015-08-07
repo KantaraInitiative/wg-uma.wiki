@@ -2,7 +2,7 @@
 
 * [UMA-Legal: Mission and Scope](https://github.com/xmlgrrl/UMA-Specifications/wiki/UMA-Legal:-Background-and-Context#uma-legal-group-mission-and-scope)
 
-* [UMA-Legal: Notes]
+* [UMA-Legal: Notes](https://github.com/xmlgrrl/UMA-Specifications/wiki/UMA-Legal:-Background-and-Context#uma-legal-meeting-minutes)
 
 * [UMA Background Materials]
 
