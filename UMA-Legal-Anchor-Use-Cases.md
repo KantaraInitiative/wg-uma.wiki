@@ -1,4 +1,42 @@
-> From Adrian, as  starting point:
+# From Binding Obs
+
+From Party to Party Relationships from Binding Obligations
+
+  ## 2.2.  Obligations of the Requesting Party  . . . . . . . . . . . 11
+
+       2.2.1.  Requesting Party-Authorizing Party: Adhere-to-Terms  . 11
+       2.2.2.  Requesting Party-Authorizing Party:
+               Make-Factual-Representations . . . . . . . . . . . . . 12
+       2.2.3.  Requesting Party-Authorization Server Operator:
+               Supply-Truthful-Claims . . . . . . . . . . . . . . . . 12
+       2.2.4.  Requesting Party-Resource Server Operator:
+               Is-Legitimate-Bearer . . . . . . . . . . . . . . . . . 12
+
+ ##    2.3.  Obligations of the Resource Server Operator  . . . . . . . 13
+
+       2.3.1.  Resource Server Operator-Authorizing Party:
+               Delegate-Protection  . . . . . . . . . . . . . . . . . 13
+       2.3.2.  Resource Server Operator-Authorization Server
+               Operator: Register-Accurately-and-Timely . . . . . . . 13
+       2.3.3.  Resource Server Operator-Authorization Server
+               Operator: Respect-Permissions  . . . . . . . . . . . . 14
+       2.3.4.  Resource Server Operator-Requesting Party:
+               Give-Accurate-Access . . . . . . . . . . . . . . . . . 14
+
+ ##    2.4.  Obligations of the Authorization Server Operator . . . . . 15
+
+       2.4.1.  Authorization Server Operator-Authorizing Party:
+               Follow-Policies-Accurately-and-Timely  . . . . . . . . 15
+       2.4.2.  Authorization Server Operator-Resource Server
+               Operator: Follow-Policies-Accurately-and-Timely  . . . 15
+       2.4.3.  Authorization Server Operator-Requesting Party:
+               Request-Limited-Claims . . . . . . . . . . . . . . . . 15
+
+ ##    2.5.  Obligations of the Authorizing Party . . . . . . . . . . . 16
+
+       2.5.1.  Authorizing Party-Requesting Party: Adhere-to-Terms  . 16
+
+# From Adrian, as  starting point:
 
 There may be only 4 distinct use-cases for UMA in healthcare. I wrote this in order to prepare for the legal subgroup this morning. Feel free to share if it's useful.
 
