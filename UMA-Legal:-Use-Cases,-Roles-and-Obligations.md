@@ -75,12 +75,7 @@ Bob’s client signs into the HIE, discovers Alice, gets authorization to EHR-1.
                Introduce-Authorization-Server 
 
 
-
-
-
-
-
-# Legal Context and Opportunity Canvas
+#  Anchoring Obligations to Key Legal Touchpoints
 
 ## The Grant of Authorization for Future Automated Transactions
 
@@ -116,7 +111,7 @@ The authorization is exists and can be captured at three levels: human readable,
 
 The human readable authorization is what the user sees when they click the green button and it is what should be primarily responsible for defining the expected business and legal outcomes resulting from that user action.  The machine readable authorization is technically defined primarily by the respective scopes correlating to the permissions displayed to the user defining what they are consenting to approve.  The lawyer readable authorization is defined by the contracts, licenses, statutes, regulations, judicial holdings and other legal rules applicable to the relevant transactions and the parties.  an electronic agent (user agents and other services via OAuth 2 enabled system).
 
-## Legal Evidence
+# Tieing Evidence to Obligations
 
 From a legal perspective, the most important aspect of records like logs and receipts is "evidence".   The work on Consent Receipt is a direct example of how logging and record keeping can provide reliable evidence of the transactions and other actions of parties using UMA. Creating and preserving the right evidence of transactions is important for basic service delivery (for day to day operations and performance measurement as well as continuity in the event of disruptions and other direct business purposes) and also the legal purpose of ensuring compliance with rules and capability of proving what happened in the event of later disputes and other reviews.
 
