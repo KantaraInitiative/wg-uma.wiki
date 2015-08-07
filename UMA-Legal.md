@@ -1,4 +1,4 @@
-> I've written up some materials in prep for the call.  Not sure where best to iterate and so I'm posting below, in this issue comment:  
+> I've written up some materials in prep for the call.  Not sure where best to iterate and so I'm posting below, in this Wiki page:  
 
 # Select Relevant Background Materials
 
