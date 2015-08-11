@@ -35,7 +35,7 @@ After WG discussion (APAC-friendly sync and 2015-08-06 telecon the next day), th
 
 3 Preserving the ability to perform step-up authentication and preserve other RqP context as part of trust elevation is important (weighing against the original proposal; a solution could potentially be worked out). see diagram from Domenico below.
 
-
+![screen shot 2015-08-10 at 8 31 36 pm](https://cloud.githubusercontent.com/assets/2357755/9187591/65b92bbc-3fa0-11e5-99bb-23a2d50f8ea0.png)
 
 In terms of absolute complexity for a developer working from scratch, the change is a modest reduction: from 7 endpoints total to 5 (or 6: some details are unclear), and from 3 tokens to 2. The new OAuth extension grant would still be fairly complex, involving at a minimum a client-to-RS-first flow, trust elevation round trips, permission tickets, and the like.
 
