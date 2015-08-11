@@ -16,6 +16,10 @@ Both of the below flow descriptions provide rich sources of clues and context ab
 
 # Draft Endpoint-Specific Swimlane 
 
+
+See: 
+https://docs.google.com/document/d/1OsIqPbVNx66vypnCzjxoFjX0AHCD_rEmgP8Q-5hnFYQ/edit?usp=sharing 
+
 UMA issues 153-154 analysis and recommendation
 (from Eve)
 
@@ -25,9 +29,13 @@ The intended benefit of the change is to enable better alignment with OAuth, sim
 
 After WG discussion (APAC-friendly sync and 2015-08-06 telecon the next day), the following points have variously been raised.
 
-Greater simplicity and alignment with OAuth is very attractive (weighing in favor of the original proposal).
-Gathering RqP consent for claims flow is important (weighing against the original proposal; the accompanying swimlane guesses at a partial solution). Andi was first to speak on this.
-Preserving the ability to perform step-up authentication and preserve other RqP context as part of trust elevation is important (weighing against the original proposal; a solution could potentially be worked out). see diagram from Domenico below.
+1 Greater simplicity and alignment with OAuth is very attractive (weighing in favor of the original proposal).
+
+2 Gathering RqP consent for claims flow is important (weighing against the original proposal; the accompanying swimlane guesses at a partial solution). Andi was first to speak on this.
+
+3 Preserving the ability to perform step-up authentication and preserve other RqP context as part of trust elevation is important (weighing against the original proposal; a solution could potentially be worked out). see diagram from Domenico below.
+
+
 
 In terms of absolute complexity for a developer working from scratch, the change is a modest reduction: from 7 endpoints total to 5 (or 6: some details are unclear), and from 3 tokens to 2. The new OAuth extension grant would still be fairly complex, involving at a minimum a client-to-RS-first flow, trust elevation round trips, permission tickets, and the like.
 
