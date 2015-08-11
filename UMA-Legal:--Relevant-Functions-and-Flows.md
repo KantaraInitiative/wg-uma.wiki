@@ -15,10 +15,9 @@ Looking to inputs and outputs of entities inside and between defined environment
 Both of the below flow descriptions provide rich sources of clues and context about the business, legal and technical factors that describe and predict how UMA may operate in practice.  They are both technically oriented explanations but include or anticipate a number of basic business or legal factors are written in plain language suitable for a broad audience.  We are fortunate to have two sources of such high quality and intelligent documentation from which legal fact patterns can be extrapolated.  Again, these works are both in rough, early draft form and are provided solely as context and a starting point.  
 
 # Draft Endpoint-Specific Swimlane 
-
-
-See: 
-https://docs.google.com/document/d/1OsIqPbVNx66vypnCzjxoFjX0AHCD_rEmgP8Q-5hnFYQ/edit?usp=sharing 
+* By Eve Maler 
+* [Draft Swimlane: UMA two-token approximation low-level with endpoints](https://drive.google.com/file/d/0BzmDX-mXg0zeOTE2VDJScF9SOHM/view?usp=sharing)...
+* Original: https://docs.google.com/document/d/1OsIqPbVNx66vypnCzjxoFjX0AHCD_rEmgP8Q-5hnFYQ/edit?usp=sharing 
 
 UMA issues 153-154 analysis and recommendation
 (from Eve)
@@ -55,8 +54,7 @@ We can actually begin design work on it very soon if we wish, based on our recen
 
 * By Justin Richer, currently under discussion 
 * Consult the current Google Group email archive for emerging thread of discussion on this post.
-
-See: https://groups.google.com/d/msg/kantara-initiative-uma-wg/a86oLezNggE/PDy7tkR7FAAJ
+* Original: https://groups.google.com/d/msg/kantara-initiative-uma-wg/a86oLezNggE/PDy7tkR7FAAJ
 
 Since I wasn't able to make the call, let me try to lay it out end to end for people to see what I'm talking about:
 
