@@ -78,6 +78,53 @@ Bob’s client signs into the HIE, discovers Alice, gets authorization to EHR-1.
 
 What are the definite and common touchpoints between parties conducting UMA transactions?  These are good places to look for purposes of understanding how and when any given party adopts an UMA role. These are also good places to reveal how and when any given party that has adopted an UMA role will then form UMA relationships with other parties in who have also adopted their own respective UMA roles. 
 
+The following are examples of currently active named roles.  A key task is ascribing each applicable role to each "actor" in each UMA use case.  To the extent additional active contexts emerge, such as use of a license, there will likely be additional named roles corresponding to that aspect of the context within which each UMA actor exists and operates. The most useful aspect of naming roles is it provides a basis for revealing or establishing the functions and obligations allocated to each role and also for identifying the relationships between each role. This is, in a sense, the work of a legal group. It is also the work of business and technical groups because the roles arise from each of those three fields.  
+
+**UMA Roles**
+
+(extracted from Binding Obligations)
+
+* Requesting Party
+* Resource Server Operator
+* Authorization Server Operator
+* Authorizing Party
+
+---
+**Statutory Privacy Roles**
+
+(extracted from ISO 29100) 
+
+* 2.11 PII controller
+
+entity (or entities) that determines the purposes and means for processing PII other than individual persons who use data for personal purposes
+
+NOTE A PII controller sometimes instructs others (e.g., PII processors) to process PII on its behalf while the responsibility for the processing remains with the PII controller.
+
+* 2.12 PII principal
+
+natural person to whom the PII relates
+NOTE Depending on the jurisdiction and the particular data protection and privacy legislation, the concept of a “PII principal” may also be defined as a “data subject”.
+
+* 2.13 PII processor
+
+entity that processes PII on behalf of and in accordance with the instructions of a PII controller
+
+* 2.26 third party
+
+an entity other than the PII principal, the PII controller and the PII processor, and the persons who are authorized to process the data under the direct authority of the PII controller or the PII processor
+
+
+**UMA Healthcare Use Case Roles**
+
+(Extracted from Adrian's use cases)
+
+* Alice
+* Bob
+* EHR-1 Operator 
+* EHR-2 Operator
+* PCP (Primary Care Provider)
+* Custodian
+
 ## 3.1.1 Extrapolating from Existing Legal Scenarios 
 
 An efficient and effective moment to adhere role-based obligations in a commercial transaction or other legal interaction is at the time a party initially adopts their role in that system.  This is like changing state from the role of "window-shopper" to "paying-customer".  In the online world, the role of paying customer and merchant also has set of contracts associated with it.  Ideally, no user will conduct transactions until after they have clearly assented to the agreements related to the role(s) associated with their account relationship(s).  A person adopts the role of "student" of a university when they have, among other things, agreed to a set of terms that define their role and corresponding rights, obligations and certain key relationships.  Similarly, a person takes on the role of "account holder" with a depository bank when they, among other things, sign the contract to set up a bank account.  A person has many roles that have no clear legal agreements associated with them in many situations including social, family, workplace, political and other contexts. A person may even develop a more formal role such as "client" with a lawyer based only on the context of conversations but without any written agreement.  Some of these roles have definite legal consequences based on other bodies of law like statutes, regulations and judicial holdings.  In some cases, roles may have multiple relevant contracts that are related to the role but none directly focused on the role, such as when two or more people discuss a business transaction at a professional conference.  Such people may be playing a clear social role of "prospective buyer" and "prospective seller" but they have no direct relationship or agreement with the other party.  
@@ -162,4 +209,3 @@ From a legal perspective, the most important aspect of records like logs and rec
 For most legal purposes, a transactional log file would suffice.  As a starting point for thinking of minimum legal requirements to effectuate UMA-compliant logs, the following is offered: 
 
 The log should contain entries for each consent.  A copy of the relevant info of each entry should be readily accessible to or sent as acknowledgement or receipt to each party to whom it is relevant.  The fully entry for a consent should indicate the relevant parties, the authorization granted by the consent, links to relevant legal rules and minimum system metadata (date-time stamp, app IDs, device ID’s, etc).  Objective test: From the log file, a neutral third party should be able to identify the relevant parties, the authorizations to which consent was granted and establish basic environmental transactional metadata (ie: how/when/where the actions took place).  Periodically posting the digest of a hash or encrypted hash of consent transaction logs to the legal notices section of a newspaper of wide circulation and/or to a generally accepted blockchain of wide distribution would be a good practice.
-
