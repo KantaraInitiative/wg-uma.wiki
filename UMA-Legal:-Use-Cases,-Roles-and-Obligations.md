@@ -1,5 +1,6 @@
 # 1. Initial Potential Legal Use Cases 
 > COMMENT: From Adrian
+* Update: https://docs.google.com/document/d/1wygXX8FvHif07KA0P4IocBL-tsUGoXEFDpEwxNLrRh8/edit
 
 There may be only 4 distinct use-cases for UMA in healthcare. I wrote this in order to prepare for the legal subgroup this morning. Feel free to share if it's useful.
 
