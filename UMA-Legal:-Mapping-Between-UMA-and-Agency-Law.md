@@ -48,6 +48,39 @@ A layman's description of UMA entities can be found in the HEART use cases; for 
 
 ### Proposal for Mapping UMA to Agency Law
 
-Adrian developed the following analysis of UMA in light of Agency law.
+Adrian, with Eve's input, developed the following analysis of UMA in light of Agency law, with embedded interpretation and questions. *This needs careful review and is not normative output of the subgroup.*
 
-tbs
+1. The unique and essential value of UMA is the ability for a Principal to specify a standards-based Agent to a Third Party.
+  1. The UMA resource owner (RO) is the Principal, the UMA authorization server (AS) is the Agent, and the UMA resource server (RS) is the Third Party.
+1. The Third Party derives value from a “safe harbor” protection when sharing data that is under its control.
+  1. The UMA RS derives value from the relationship established with the AS when the RS is releasing the data under the RS’s control.
+1. The Principal derives value from the ability to delegate control to the same accountable proxy across a wide range of third parties.
+  1. The UMA RO gets benefit from leveraging a single UMA AS over a wide range of (or at least multiple) RS’s. The UMA AS may also get a benefit if this is its business model (authorization-as-a-service).
+1. The Principal has a direct relationship with the Third Party and can use that to introduce the Agent as well as to notify the Third Party of changes to the Agent relationship.
+  1. The UMA RO has a direct relationship with the UMA RS already, independent of the AS, and the RO can introduce the RS to the RO’s AS.
+1. The Principal grants Actual Authority (3.01) to the Agent to express assent for the Agent to act on the Principal’s behalf.
+  1. The UMA RO, by virtue of authorizing the issuance of the UMA protection API token (PAT), signals its approval for the Third Party to use the Agent for resource protection (spec). The UMA RS retains the ability to protect any subset of the RO’s resources that it likes using different means or different Agents (spec).
+1. The contract between the Principal and the Third Party that introduces the Agent is the ROI Form and establishes Apparent Authority (2.03) and (3.03). The ROI Form includes provision for Notification (5.01) to and by the Agent.
+  1. This contract presumes a “new ROI form” that is digital. Could it encompass the PAT issuance process, for one? The PAT process could display terms and conditions on top of just the token issuance.
+1. Apparent Authority ends when the Third Party that an Agent deals with is reasonably notified. (3.11)
+  1. The process in #6 should cover this.
+1. The Agent may be anyone or anything, including open source software built by the Principal. (3.05)
+  1. How much real choice does the RO get over their choice of AS? Is it possible for a Third Party to refuse to work with a Principal’s Agent? If so, on what grounds?
+1. The UMA Requesting Party can be a coprincipal (3.16) in the Agent but this would require an Actual Authority relationship between with the Agent which might compromise the Requesting Party’s privacy.
+  1. The UMA requesting party (RqP) develops a similar/reciprocal, though somewhat weaker relationship with the UMA AS than does the UMA RO. E.g., the UMA RqP, by virtue of authorizing the issuance of the UMA authorization API token (AAT), signals its approval for the [UMA client -- what is it legally?] to use the Agent for seeking and gaining authorization to the RO’s recources.
+1. ??? What are the UMA Client and the Requesting Party under Agency Law?
+  1. Dunno.
+1. The Third Party (UMA-RS) that registers an Agent (UMA-AS) deserves a Payment (8.14) to offset their cost in offering the API and their opportunity cost of foregoing the branding and advertising benefits of a manual Web portal that would otherwise tax the Principal's attention.
+1. The Third Party is encouraged to provide a choice of Agents for Principals that don't already have one. The Agent can be changed by the Principal at any later time. This is not required by Agency Law but it would provide a large incentive for RSs to adopt UMA before someone else does.
+1. ??? Can an identity provider or credential broker be a subagent (3.15) of the Agent as a means to protect the Requesting Party’s privacy?
+  1. Dunno.
+1. Based on agency law and the analysis above, here is a list of the “minimum viable product” requirements for a technical protocol involving a Principal, an Agent, and a Third Party. The endpoints or parameters would be:
+  1. a human-readable (PDF/HTML) version of the applicable contract (ROI Form?),
+  1. agent URI or human-readable means to introduce the agent,
+  1. agent choices offered by third-party for principals that don’t have one,
+  1. protected resource URI and human-readable name for display by the Agent,
+  1. endpoints for notification of contract changes or cancellation (in both directions), including public keys to enable secure and accountable communications,
+  1. endpoint to notify agent of contract activity including a description, link, or reference to the client and requesting party involved,
+  1. generic contract terms including expiration date of contract, option for unilateral cancellation, read, write, or read/write transactions on the resource,
+  1. an account where the RS can receive payment and a means to link payment to an authorized transaction,
+  1. names and signatures of both the resource owner and the third-party.
