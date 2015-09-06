@@ -2,7 +2,7 @@ Because Agency law is well understood and relatively consistent in various juris
 
 It was suggested that we use [Restatement (Third) of the Law - Agency](https://users.wfu.edu/palmitar/ICBCorporations-Companion/Conexus/UniformActs/Restatement(third)Agency.pdf) to inform our analysis.
 
-Generally, the party we are most concerned with is "Alice", our personification of an individual serving as an UMA resource owner. Thus, she is typically the Principal. See the [legal terminology page](tbs) for important information about terminology in order to understand the analysis on this page.
+Generally, the party we are most concerned with is "Alice", our personification of an individual serving as an UMA resource owner. Thus, she is typically the Principal. See the [Terminology](https://github.com/KantaraInitiative/wg-uma/wiki/UMA-Legal:-Terminology) page in order to understand terms used on this page.
 
 ## Mapping OAuth to Agency Law
 
