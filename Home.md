@@ -1,26 +1,11 @@
 ## Welcome to the UMA GitHub wiki!
 
-**The UMA-Legal group is developing the following content on this wiki:**
+This wiki is an adjunct to the [Kantara Initiative UMA WG wiki](https://kantarainitiative.org/confluence/display/uma/Home). Artifacts related to the UMA WG's legal subgroup effort appear here:
 
-* [UMA-Legal: Background and Context:](https://github.com/xmlgrrl/UMA-Specifications/wiki/UMA-Legal:-Background-and-Context)
+* [Mission, timeline, and deliverables](https://github.com/KantaraInitiative/wg-uma/wiki/UMA-Legal:-Subgroup-Mission,-Timeline,-and-Deliverables)
 
-* [UMA-Legal: Use Cases, Roles and Obligations:](https://github.com/xmlgrrl/UMA-Specifications/wiki/UMA-Legal:-Use-Cases,-Roles-and-Obligations)
+* [Background and context](https://github.com/KantaraInitiative/wg-uma/wiki/UMA-Legal:-Background-and-Context)
 
-**For UMA's GitHub Issues**:
+* [Use cases, roles, and obligations](https://github.com/KantaraInitiative/wg-uma/wiki/UMA-Legal:-Use-Cases,-Roles-and-Obligations)
 
-* [Active Issues:](https://github.com/xmlgrrl/UMA-Specifications/issues)
-
-* [Closed Issues:](https://github.com/xmlgrrl/UMA-Specifications/issues?q=is%3Aissue+is%3Aclosed)
-
-**UMA Email Archives**: 
-
-* [Kantara Mailman Archives:](http://kantarainitiative.org/pipermail/wg-uma/)
-
-* [Google Group Email Archives:](https://groups.google.com/forum/#!forum/kantara-initiative-uma-wg)
-
-
-**Kantara's UMA Workgroup Pages**:
-
-* [UMA Workgroup Homepage:](https://kantarainitiative.org/confluence/display/uma/Home)
-
-* [Join the UMA Workgroup:](http://signup.kantarainitiative.org/?selectedGroup=11)
+UMA [specifications](https://github.com/KantaraInitiative/wg-uma) and [issues](https://github.com/KantaraInitiative/wg-uma/issues) are also managed on GitHub. You can find email archives in two forms: [Mailman](http://kantarainitiative.org/pipermail/wg-uma/) and [Google Group](https://groups.google.com/forum/#!forum/kantara-initiative-uma-wg).
