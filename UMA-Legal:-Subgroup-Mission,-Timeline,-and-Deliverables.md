@@ -1,5 +1,3 @@
-# Mission, Timeline, and Deliverables
-
 The UMA Work Group has had ad hoc legal-focused meetings and legal subgroup meetings from time to time. In August 2015, a formal(ish) legal subgroup was formed. In its first telecon on [2015-08-07](https://groups.google.com/forum/#!searchin/kantara-initiative-uma-wg/Notes$20from$20UMA$20legal$20subgroup/kantara-initiative-uma-wg/QbETA1wPzJ8/yIJJiIUKFAAJ), a proposed subgroup mission statement and additionally provided context were discussed and confirmed. The overall goal: Accelerate adoption and reduce inhibitors in a business context.
 
 ## Mission
