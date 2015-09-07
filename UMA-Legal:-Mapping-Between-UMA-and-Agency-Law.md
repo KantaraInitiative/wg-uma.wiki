@@ -60,7 +60,7 @@ Adrian, with Eve's input, developed the following analysis of UMA in light of Ag
   1. The UMA RO has a direct relationship with the UMA RS already, independent of the AS, and the RO can introduce the RS to the RO’s AS.
 1. The Principal grants Actual Authority (3.01) to the Agent to express assent for the Agent to act on the Principal’s behalf.
   1. The UMA RO, by virtue of authorizing the issuance of the UMA protection API token (PAT), signals its approval for the Third Party to use the Agent for resource protection (spec). The UMA RS retains the ability to protect any subset of the RO’s resources that it likes using different means or different Agents (spec).
-1. The contract between the Principal and the Third Party that introduces the Agent is the ROI Form and establishes Apparent Authority (2.03) and (3.03). The ROI Form includes provision for Notification (5.01) to and by the Agent.
+1. The contract between the Principal and the Third Party that introduces the Agent is the "ROI Form" (*needs to be defined and taken out of a healthcare context*) and establishes Apparent Authority (2.03) and (3.03). The ROI Form includes provision for Notification (5.01) to and by the Agent.
   1. This contract presumes a “new ROI form” that is digital. Could it encompass the PAT issuance process, for one? The PAT process could display terms and conditions on top of just the token issuance.
 1. Apparent Authority ends when the Third Party that an Agent deals with is reasonably notified. (3.11)
   1. The process in #6 should cover this.
