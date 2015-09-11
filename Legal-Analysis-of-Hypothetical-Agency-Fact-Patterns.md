@@ -45,7 +45,7 @@ Listing the legal party (by name) and the UMA role and then the business and/or 
 
  “negative use case”, growing out of the agency and “RS risk” discussion we’ve been having:
 
-“I, a US hospital, have an online service that exposed a FHIR API for electronic medical records. Alice set up policies at her consumer-grade AS, and I accepted outsourcing authorization there. The token from the AS told me that it was okay to give client MobileApp and requesting party Bob access, so I did. But then Alice sued me/complained/reported me/(something else bad)”. (Adrian can comment on real-life examples somewhat analogous to this, with breaches and such.)
+“I, US hospital NYP, have an online service that exposes a FHIR API for electronic medical records. Alice set up policies at her consumer-grade AS Schmoogle, and I accepted outsourcing authorization there. One of her policies said "Share my entire EMR with Dr. Bob using PortalPro client app for an indeterminate period." Dr. Bob requested access to the EMR using PortalPro. The token from the AS told me that it was okay to give access, so I did. But then Alice sued me”.
 
 ## The Legal Issues Presented:
 
