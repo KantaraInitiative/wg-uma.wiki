@@ -4,8 +4,7 @@ The [Restatement (Third) of the Law of Agency](https://users.wfu.edu/palmitar/IC
 
 
 
-
-## Mapping OAuth to Agency Law
+## Mapping OAuth 2 to Agency Law
 
 Generally, the party we are most concerned with is "Alice", our personification of an individual serving as an UMA resource owner. Thus, she is typically the Principal. See the [Terminology](https://github.com/KantaraInitiative/wg-uma/wiki/UMA-Legal:-Terminology) page in order to understand terms used on this page.
 
@@ -13,7 +12,7 @@ UMA is built on the OAuth 2 protocol, so OAuth 2 is fundamental to UMA.
 
 A layman's description of OAuth entities can be found in the HEART use cases; for example, [Elderly Mom with Family Caregiver](https://docs.google.com/document/d/1V3e_fDH63fNDsV-WOGKcyg0ebuW165DOpjY_RcuMk4U/edit#heading=h.h6oukcn7dpmy). Though the use case is health-related, the OAuth description is not.
 
-### Basic OAuth Flow
+### Basic OAuth 2 Flow
 
 Here is a very brief list of typical OAuth technical interactions that helped us analyze the Agency proposition (leaving out many complex security-related details that are unrelated to our purposes here). Note that in OAuth, it can be assumed that the AS and RS software are co-located and are run by the same party. Hence, we say "AS/RS".
 
