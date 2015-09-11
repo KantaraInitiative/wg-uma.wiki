@@ -1,6 +1,6 @@
 Because Agency law is well understood and relatively consistent in various jurisdictions around the world, and because it is more fundamental than contract law, it is valuable to map UMA parties and flows to interpretations of Principal, Agent, and Third Party roles. This is a first step towards structuring an UMA-related transaction.
 
-# Understanding and Applying Agency Law
+# Understanding and Applying the Law of Agency
 
 The [Restatement (Third) of the Law of Agency](https://users.wfu.edu/palmitar/ICBCorporations-Companion/Conexus/UniformActs/Restatement(third)Agency.pdf) is the best available source of agency law rules and should be used to inform our analysis.
 
