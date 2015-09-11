@@ -9,6 +9,9 @@ Listing the legal party (by name) and the UMA role and then the business and/or 
 
 **Agency Law Role(s)**
 
+**FIPS/Privacy Law Role(s)**
+
+[Individual](https://github.com/KantaraInitiative/wg-uma/wiki/UMA-Legal:-Terminology#individual)
 
 ## Schmoogle: 
 **UMA Roles**
