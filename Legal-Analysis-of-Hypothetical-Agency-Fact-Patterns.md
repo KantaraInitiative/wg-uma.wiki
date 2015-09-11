@@ -25,5 +25,14 @@ Why does it take 6 months and 4.5 Million records breached to detect a breach ha
 Why did it take a month for the Resource Server to investigate and respond to Alice's complaint (this escalates the cost of the damages caused by the breach.)
 Was the Resource Server following typical industry practice in managing the security of their system? - The jury said yes :-(
 
-## Breaking Down the Key Components:
+# Breaking Out the Key Components:
 
+Listing the legal party (by name) and the UMA role and then the business and/or legal role.
+
+## Alice: Authorizing Party
+
+## 
+
+## The Hospital: Resource Server Operator: 
+
+## Bob: Requesting Party
