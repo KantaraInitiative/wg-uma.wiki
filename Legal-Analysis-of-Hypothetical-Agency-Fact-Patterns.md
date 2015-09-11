@@ -2,13 +2,17 @@
 
 Listing the legal party (by name) and the UMA role and then the business and/or legal role.
 
-## Alice: Authorizing Party
+## Alice: 
+* Authorizing Party
 
-## Scmoogle: Authorization Server Operator
+## Scmoogle: 
+* Authorization Server Operator
 
-## The Hospital: Resource Server Operator: 
+## The Hospital: 
+* Resource Server Operator: 
 
-## Bob: Requesting Party
+## Bob: 
+* Requesting Party
 
 # The Fact Pattern (From Eve and Adrian):
 
