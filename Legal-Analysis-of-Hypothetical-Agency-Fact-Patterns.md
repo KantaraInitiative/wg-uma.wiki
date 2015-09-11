@@ -8,16 +8,16 @@ Listing the legal party (by name) and the UMA role and then the business and/or 
 ## Schmoogle: 
 * Authorization Server Operator
 
-## Client Provider:
-* 
+## PortalPro, Inc
+* Client Provider:
 
-## Client Operator:
 
 ## The Hospital: 
 * Resource Server Operator: 
 
 ## Bob: 
 * Requesting Party
+* Client Operator:
 
 # The Fact Pattern (From Eve and Adrian):
 
