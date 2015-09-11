@@ -3,21 +3,33 @@
 Listing the legal party (by name) and the UMA role and then the business and/or legal role.
 
 ## Alice: 
+**UMA Roles**
+
 * Authorizing Party
 
 ## Schmoogle: 
+**UMA Roles**
+
 * Authorization Server Operator
 
 ## PortalPro, Inc
-* Client Provider:
+**UMA Roles**
 
+* Portal Provider
 
 ## The Hospital: 
+**UMA Roles**
+
 * Resource Server Operator: 
+* Bob's Client Provider:
 
 ## Bob: 
+**UMA Roles**
+
 * Requesting Party
 * Client Operator:
+
+
 
 # The Fact Pattern (From Eve and Adrian):
 
