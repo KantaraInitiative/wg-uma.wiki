@@ -1,3 +1,15 @@
+# Breaking Out the Key Components:
+
+Listing the legal party (by name) and the UMA role and then the business and/or legal role.
+
+## Alice: Authorizing Party
+
+## 
+
+## The Hospital: Resource Server Operator: 
+
+## Bob: Requesting Party
+
 # The Fact Pattern (From Eve and Adrian):
 
  “negative use case”, growing out of the agency and “RS risk” discussion we’ve been having:
@@ -25,14 +37,3 @@ To prepare for tomorrow's agenda, here is the composite list of real-life exampl
 * Why did it take a month for the Resource Server to investigate and respond to Alice's complaint (this escalates the cost of the damages caused by the breach.)
 * Was the Resource Server following typical industry practice in managing the security of their system? - The jury said yes :-(
 
-# Breaking Out the Key Components:
-
-Listing the legal party (by name) and the UMA role and then the business and/or legal role.
-
-## Alice: Authorizing Party
-
-## 
-
-## The Hospital: Resource Server Operator: 
-
-## Bob: Requesting Party
