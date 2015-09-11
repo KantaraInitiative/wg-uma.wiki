@@ -10,20 +10,19 @@ What legal role(s) and corresponding rules apply to the actions and data of the 
 What are the potential or probable outcomes if things go wrong (eg: result of enforcement actions, allocation of loss or other dispute resolutions)? 
 What advice or other resources for parties seeking to adopt UMA could help them manage legal risks and/or structure legal affairs to expand or create new value? 
 
-
-
 ## The Legal Issues Presented:
 
-To prepare for tomorrow's agenda, here is the composite list of real-life examples of negatives. Please read these in the context of a Resource Server holding records for 4.5 Million Alices and accessible to some 10,000 Bobs:
-Was it really Bob that accessed the resource or someone that Bob shared credentials with in his office?
-Why is it that the Resource Server did not implement a Bob authentication means that would mitigate sharing of credentials by Bob?
-Why was it that Bob's staff member, who is not an employee of the Resource Server institution, could get access even though they were not trained in security practices by the institution?
-Why didn't the Resource Server system notice that Bob had no prior relationship with this particular patient and kick the request out for enhanced audit?
-Why doesn't the Resource Server notify Alice of significant events such as a new Bob in a remote location getting access to her resource?
-Why does the Resource Server depend on an honor code and whistle blowers to detect breaches?
-Why does it take 6 months and 4.5 Million records breached to detect a breach had taken place?
-Why did it take a month for the Resource Server to investigate and respond to Alice's complaint (this escalates the cost of the damages caused by the breach.)
-Was the Resource Server following typical industry practice in managing the security of their system? - The jury said yes :-(
+To prepare for tomorrow's agenda, here is the composite list of real-life examples of negatives. Please read these in the context of a Resource Server holding records for 4.5 Million Alice's and accessible to some 10,000 Bobs:
+
+* Was it really Bob that accessed the resource or someone that Bob shared credentials with in his office?
+* Why is it that the Resource Server did not implement a Bob authentication means that would mitigate sharing of credentials by Bob?
+* Why was it that Bob's staff member, who is not an employee of the Resource Server institution, could get access even though they were not trained in security practices by the institution?
+* Why didn't the Resource Server system notice that Bob had no prior relationship with this particular patient and kick the request out for enhanced audit?
+* Why doesn't the Resource Server notify Alice of significant events such as a new Bob in a remote location getting access to her resource?
+* Why does the Resource Server depend on an honor code and whistle blowers to detect breaches?
+* Why does it take 6 months and 4.5 Million records breached to detect a breach had taken place?
+* Why did it take a month for the Resource Server to investigate and respond to Alice's complaint (this escalates the cost of the damages caused by the breach.)
+* Was the Resource Server following typical industry practice in managing the security of their system? - The jury said yes :-(
 
 # Breaking Out the Key Components:
 
