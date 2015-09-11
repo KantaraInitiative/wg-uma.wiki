@@ -1,12 +1,15 @@
 Because Agency law is well understood and relatively consistent in various jurisdictions around the world, and because it is more fundamental than contract law, it is valuable to map UMA parties and flows to interpretations of Principal, Agent, and Third Party roles. This is a first step towards structuring an UMA-related transaction.
 
-It was suggested that we use [Restatement (Third) of the Law - Agency](https://users.wfu.edu/palmitar/ICBCorporations-Companion/Conexus/UniformActs/Restatement(third)Agency.pdf) to inform our analysis.
+The [Restatement (Third) of the Law of Agency](https://users.wfu.edu/palmitar/ICBCorporations-Companion/Conexus/UniformActs/Restatement(third)Agency.pdf) is the best available source of agency law rules and should be used to inform our analysis.
 
-Generally, the party we are most concerned with is "Alice", our personification of an individual serving as an UMA resource owner. Thus, she is typically the Principal. See the [Terminology](https://github.com/KantaraInitiative/wg-uma/wiki/UMA-Legal:-Terminology) page in order to understand terms used on this page.
+
+
 
 ## Mapping OAuth to Agency Law
 
-UMA is built on OAuth technology, so OAuth is fundamental to UMA.
+Generally, the party we are most concerned with is "Alice", our personification of an individual serving as an UMA resource owner. Thus, she is typically the Principal. See the [Terminology](https://github.com/KantaraInitiative/wg-uma/wiki/UMA-Legal:-Terminology) page in order to understand terms used on this page.
+
+UMA is built on the OAuth 2 protocol, so OAuth 2 is fundamental to UMA.
 
 A layman's description of OAuth entities can be found in the HEART use cases; for example, [Elderly Mom with Family Caregiver](https://docs.google.com/document/d/1V3e_fDH63fNDsV-WOGKcyg0ebuW165DOpjY_RcuMk4U/edit#heading=h.h6oukcn7dpmy). Though the use case is health-related, the OAuth description is not.
 
@@ -84,3 +87,96 @@ Adrian, with Eve's input, developed the following analysis of UMA in light of Ag
   1. generic contract terms including expiration date of contract, option for unilateral cancellation, read, write, or read/write transactions on the resource,
   1. an account where the RS can receive payment and a means to link payment to an authorized transaction,
   1. names and signatures of both the resource owner and the third-party.
+
+
+# Solving Agency Law Fact Patterns and Hypothetical Situations
+
+A FRAMEWORK OF ANALYSIS FOR THE LAW OF AGENCY
+http://scholarship.law.umt.edu/cgi/viewcontent.cgi?article=1408&context=mlr
+
+Simple Primer on Legal Reasoning and Analysis:
+* http://www.lawnerds.com/guide/irac.html
+
+**Bar Exam written Agency Law Fact Patterns and Example "Good Answers"**
+
+State of CA Bar Exam:  See Question 6: 
+* http://admissions.calbar.ca.gov/portals/4/documents/gbx/February-2013-CBX%20Selected%20Answers%20Essays.pdf
+
+State of MD Bar Exam: See Question #2 and Representative Good Answer #1:
+* http://mdcourts.gov/ble/examanswers/2012/201207gbrepresentativegoodanswers.pdf
+
+State of GA Bar Exam:
+* Questions: https://www.gabaradmissions.org/feb02q
+* Good Answers: https://www.gabaradmissions.org/feb02a
+
+Example "Killer Outline" of Star Law Students from Yesteryears
+**I notices this outlines has a lot of hypothetical scenarios and solutions and are worth a look.  Such killer outlines are the source of much knowledge among law students and are passed down to future entering classes with care and deep appreciation** 
+
+* http://www.stcl.edu/students/SBA%20Outline%20Bank/A_PProblems%5B1%5DTilton.doc
+* https://www.hitpages.com/doc/6428878310473728/29/
+
+
+# Understanding Agency Law Overall
+
+ILLINOIS PATTERN JURY INSTRUCTIONS-CIVIL AGENCY LAW 
+Agency law instructions for juries for use in tort cases in which there is an
+issue of vicarious liability based on principles of agency. 
+* http://www.illinoiscourts.gov/circuitcourt/civiljuryinstructions/50.00.pdf
+
+* Creative Commons Compilation on The Legal Environment and Business Law:  * http://2012books.lardbucket.org/books/the-legal-environment-and-business-law-executive-mba-edition/index.html
+ Agency Law Chapters:
+* http://2012books.lardbucket.org/books/the-legal-environment-and-business-law-executive-mba-edition/s14-relationships-between-principa.html
+* http://2012books.lardbucket.org/books/the-legal-environment-and-business-law-executive-mba-edition/s15-liability-of-principal-and-age.html
+
+Digital Commons Network: Agency Commons
+* http://network.bepress.com/law/agency/
+
+See: "Defining Agency And Its Scope"
+* http://scholarship.law.duke.edu/faculty_scholarship/3417/
+
+Also see: Simple study-aid summary of basic principles:
+ * Under Il law: https://quizlet.com/12759249/il-bar-exam-agency-and-partnership-flash-cards/
+ * Under MD law: https://quizlet.com/17361865/agency-partnership-bar-exam-md-flash-cards/
+
+ ##  Understanding Key Specific Aspects of Agency Law
+
+The Mechanisms of Control
+ * http://scholarship.law.duke.edu/faculty_scholarship/864/
+
+ The Contours and Composition of Agency Doctrine: Perspectives from History and Theory on Inherent Agency Power
+ * http://scholarship.law.duke.edu/cgi/viewcontent.cgi?article=6042&context=faculty_scholarship
+
+ Agency Models in Law and Economics (by Posner)
+   * http://www.law.uchicago.edu/files/files/92.EAP_.Agency.pdf
+
+ SQUARING UNDISCLOSED AGENCY LAW WITH CONTRACT THEORY
+ * http://www.bu.edu/rbarnett/squaring.htm
+
+ Liability to Third Parties and Termination
+ * http://abogado.pbworks.com/w/file/fetch/43886739/chp32.pdf
+
+## Electronic Agents and Automated Transactions
+
+See: The conclusion of contracts by software agents in the eyes of the law.
+* http://www.researchgate.net/publication/221456172_The_conclusion_of_contracts_by_software_agents_in_the_eyes_of_the_law
+
+ALSO See: ARTIFICIAL AGENTS AND THE CONTRACTING PROBLEM: A SOLUTION VIA AN AGENCY ANALYSIS
+* http://illinoisjltp.com/journal/wp-content/uploads/2013/10/Chopra.pdf
+
+The Use of Electronic Agents Questioned Under Contractual Law: Suggested Solutions on a European American Level
+* http://repository.jmls.edu/cgi/viewcontent.cgi?article=1184&context=jitpl
+
+Also See: Reconciling the Promise of Agency Law Doctrine with Contract, Tort and Property Law Restrictions on Electronic Agent Deployment
+* https://faculty.ist.psu.edu/bagby/Pubs/Bagby-eAgency-Hurst2-041.pdf
+
+Legal Issues in Agents for Electronic Contracting
+* http://www.computer.org/csdl/proceedings/hicss/2005/2268/05/22680134a.pdf
+
+Agency Law in Cyberspace
+* http://scholarship.law.duke.edu/faculty_scholarshttps://www.hitpages.com/doc/6428878310473728/29/hip/1322/
+
+Also See:  Computer Programs Are People, Too: How treating smart programs as legal persons could change privacy as we know it.
+* http://www.thenation.com/article/computer-programs-are-people-too
+
+Also See: Automating Conflict-Of-Interest Reporting The FTC’s new rules mandating blogger conflict-of-interest disclosure are based on antiquated technological assumptions.
+* https://www.ftc.gov/sites/default/files/documents/public_events/how-will-journalism-survive-internet-age/snider1.pdf
