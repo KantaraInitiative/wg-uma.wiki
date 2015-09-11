@@ -2,7 +2,7 @@ Because Agency law is well understood and relatively consistent in various juris
 
 The [Restatement (Third) of the Law of Agency](https://users.wfu.edu/palmitar/ICBCorporations-Companion/Conexus/UniformActs/Restatement(third)Agency.pdf) is the best available source of agency law rules and should be used to inform our analysis.
 
-
+To complete this exercise well, it is important to actually understand and be able to apply Agency Law correctly to relevant scenarios and use cases.  Legal "Fact Patterns" and "Hypothetical Cases" are common tools in the law for achieving this type of proficiency.  Please take a look at the [agency law resources](https://github.com/KantaraInitiative/wg-uma/wiki/UMA-Legal:-Mapping-Between-UMA-and-Agency-Law#solving-agency-law-fact-patterns-and-hypothetical-situations) below, to develop a basic working understanding and ability to apply these rules. These materials were selected specifically for use by the UMA Legal Subgroup and reflect the method used by law.MIT.edu to prep non-lawyers for team participation in multi-disciplanary, cross-functional business, legal and technical professional development and training.  
 
 ## Mapping OAuth 2 to Agency Law
 
