@@ -1,10 +1,13 @@
 The original terms defined in the [Binding Obligations](https://docs.kantarainitiative.org/uma/draft-uma-trust.html#anchor4) draft specification are useful, no matter what we ultimately decide to do with the rest of that document. Following is an enhanced list of term definitions we will use for parties in the UMA-Legal pages of this wiki:
 
-Individual
+# Individual
+
 :   A natural person (that is, a human being) with the capacity to take on contractual duties and obligations as a participant in an UMA (or OAuth) interaction.
 Non-Person Entity (NPE)
 :   A legal person (such as a corporation) with the capacity to take on contractual duties and obligations as a participant in an UMA (or OAuth) interaction.
-Subject
+
+# Subject
+
 :   An Individual or NPE. Subjects play various roles in achieving and seeking user-managed access, and the same Subject might serve in multiple contractual roles.
 resource owner (RO)/Authorizing Party
 :   A Subject that fills the UMA "resource owner" role, using and configuring software services that variously fill the "authorization server" and "resource server" roles. This Subject is the "user" in "User-Managed Access"; UMA's first priority is to enable Individuals to serve in the Authorizing Party role, though NPEs can serve in this role as well. Alternatively, in an OAuth context, this may refer to an OAuth RO/Authorizing Party.
