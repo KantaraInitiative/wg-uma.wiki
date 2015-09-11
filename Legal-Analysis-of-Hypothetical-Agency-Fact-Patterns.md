@@ -7,10 +7,16 @@ Listing the legal party (by name) and the UMA role and then the business and/or 
 
 * Authorizing Party
 
+**Agency Law Role(s)**
+
+
 ## Schmoogle: 
 **UMA Roles**
 
 * Authorization Server Operator
+
+**Agency Law Role(s)**
+
 
 ## PortalPro, Inc
 **UMA Roles**
@@ -23,11 +29,15 @@ Listing the legal party (by name) and the UMA role and then the business and/or 
 * Resource Server Operator: 
 * Bob's Client Provider:
 
+**Agency Law Role(s)**
+
 ## Bob: 
 **UMA Roles**
 
 * Requesting Party
 * Client Operator:
+
+**Agency Law Role(s)**
 
 
 
